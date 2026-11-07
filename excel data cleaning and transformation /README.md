@@ -5,4 +5,5 @@ Correcting Inconsistent Data: Standardized product names and category formats an
 Removing Duplicates: Identified and removed duplicate records to maintain data accuracy. 
 Splitting and Merging Data: Separated Product ID into Manufacturing Date and Country Code. Combined Brand Name and Product Name into a single column called Product Brand. 
 Number Formatting: Formatted Price as currency and Manufacturing Date in DD-MM-YYYY format. 
-Conditional Formatting: Applied data bars or color scales to the Price column and highlighted products belonging to the Electronics category. 
+Conditional Formatting: Applied data bars or color scales to the Price column and highlighted products belonging to the Electronics category.
+test github
